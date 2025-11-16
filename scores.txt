@@ -1,0 +1,1 @@
+[{"name": "van", "mode": "Normal", "score": 21}, {"name": "1", "mode": "Normal", "score": 14}, {"name": "as", "mode": "Normal", "score": 13}, {"name": "van", "mode": "Hard", "score": 9}, {"name": "ket", "mode": "Normal", "score": 7}]
