@@ -1,1 +1,27 @@
-[{"name": "van", "mode": "Normal", "score": 21}, {"name": "1", "mode": "Normal", "score": 14}, {"name": "as", "mode": "Normal", "score": 13}, {"name": "van", "mode": "Hard", "score": 9}, {"name": "ket", "mode": "Normal", "score": 7}]
+[
+  {
+    "name": "1",
+    "mode": "Normal",
+    "score": 42
+  },
+  {
+    "name": "vv",
+    "mode": "Normal",
+    "score": 24
+  },
+  {
+    "name": "wdwa",
+    "mode": "Normal",
+    "score": 15
+  },
+  {
+    "name": "cxx",
+    "mode": "Normal",
+    "score": 13
+  },
+  {
+    "name": "c",
+    "mode": "Normal",
+    "score": 12
+  }
+]

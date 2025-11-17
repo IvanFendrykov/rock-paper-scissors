@@ -50,7 +50,6 @@ def main():
         print("3 - Exit game")
 
         choice = input("Choose an action: ").strip()
-
         match choice:
             case "1":
                 play_game()
